@@ -1,3 +1,11 @@
+## Installation & Usage
+
+1. Copy `main.js`, `manifest.json` and `styles.css` into `<vault>/.obsidian/plugins/ob-code-assist/`.
+2. Restart Obsidian and enable **Code Assist** in Settings → Community plugins.
+3. Every code block gets a small toolbar (copy / download / fold). Use the command palette for inserting snippets (`;;` triggers inline completion), wrapping a selection in a fenced block, cleaning code copied from web pages, or turning a selection into a code note.
+
+The optional AI explanation is off by default and only talks to an Ollama endpoint you configure; no API keys are bundled.
+
 # 代码辅助 Code Assist
 
 写代码笔记时少做重复动作：复制、下载、折叠、清洗、包成代码块、把选中代码直接变成一篇笔记。
